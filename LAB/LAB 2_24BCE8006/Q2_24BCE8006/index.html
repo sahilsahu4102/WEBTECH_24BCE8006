@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Account</title>
+  <!-- Working Font Awesome 6 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <i class="fa-solid fa-user-plus"></i> Create Account
+    </div>
+
+    <form id="f" onsubmit="create(event)">
+      <div class="row">
+        <div class="col">
+          <label><i class="fa-solid fa-user"></i> First name *</label>
+          <input type="text" id="fn" placeholder="enter your first name" required>
+        </div>
+        <div class="col">
+          <label><i class="fa-regular fa-user"></i> Last name</label>
+          <input type="text" placeholder="enter your last name">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label><i class="fa-solid fa-envelope"></i> Email*</label>
+          <input type="email" placeholder="enter your email" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label><i class="fa-solid fa-lock"></i> Password *</label>
+          <input type="password" id="p1" placeholder="enter your password" required>
+        </div>
+        <div class="col">
+          <label><i class="fa-solid fa-shield-halved"></i> Confirm Password *</label>
+          <input type="password" id="p2" placeholder="enter your password again" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label><i class="fa-solid fa-venus-mars"></i> Gender:</label>
+          <span class="opt"><input type="radio" name="g" required> <i class="fa-solid fa-mars"></i> Male</span>
+          <span class="opt"><input type="radio" name="g"> <i class="fa-solid fa-venus"></i> Female</span>
+        </div>
+        <div class="col">
+          <label><i class="fa-solid fa-icons"></i> Hobbies</label>
+          <span class="opt"><input type="checkbox"> <i class="fa-solid fa-music"></i> Music</span>
+          <span class="opt"><input type="checkbox"> <i class="fa-solid fa-futbol"></i> Sports</span>
+          <span class="opt"><input type="checkbox"> <i class="fa-solid fa-plane"></i> Travel</span>
+          <span class="opt"><input type="checkbox"> <i class="fa-solid fa-film"></i> Movies</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label><i class="fa-solid fa-briefcase"></i> Source of Income</label>
+          <select>
+            <option>Employed</option>
+            <option>Self-employed</option>
+            <option>Student</option>
+            <option>Unemployed</option>
+          </select>
+        </div>
+        <div class="col">
+          <label><i class="fa-solid fa-sack-dollar"></i> Income</label>
+          <div class="range">
+            <input type="range" min="20" max="200" value="20"
+              oninput="document.getElementById('v').innerText = this.value + 'K'">
+            <span id="v">20K</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label><i class="fa-solid fa-camera"></i> Upload Profile Picture</label>
+          <input type="file" class="file" accept="image/*">
+        </div>
+        <div class="col">
+          <label><i class="fa-solid fa-cake-candles"></i> Age</label>
+          <input type="number" value="18" min="1" max="100">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label><i class="fa-solid fa-pen"></i> Bio</label>
+          <textarea rows="4"></textarea>
+        </div>
+      </div>
+    </form>
+
+    <div class="footer">
+      <button type="submit" form="f"><i class="fa-solid fa-check"></i> Create</button>
+    </div>
+  </div>
+
+  <script>
+    function create(e) {
+      e.preventDefault();
+      let p1 = document.getElementById("p1").value;
+      let p2 = document.getElementById("p2").value;
+      if (p1 != p2) {
+        alert("Passwords do not match");
+        return;
+      }
+      let n = document.getElementById("fn").value;
+      alert("Account created for " + n + "!");
+      document.getElementById("f").reset();
+      document.getElementById("v").innerText = "20K";
+    }
+  </script>
+
+</body>
+</html>
