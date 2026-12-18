@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign Up</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Sign Up</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend><span class="number">1</span> Your Basic Info</legend>
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="user_name" />
+                </p>
+                <p>
+                    <label for="mail">Email:</label>
+                    <input type="email" id="mail" name="user_email" />
+                </p>
+                <p>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="user_password" />
+                </p>
+                <p>
+                    <span class="title">Age:</span>
+                    <input type="radio" id="under13" name="age" value="under_13" />
+                    <label for="under13" class="light">Under 13</label><br>
+                    <input type="radio" id="over13" name="age" value="over_13" />
+                    <label for="over13" class="light">Over 13</label>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend><span class="number">2</span> Your Profile</legend>
+                <p>
+                    <label for="bio">Bio:</label>
+                    <textarea id="bio" name="user_bio"></textarea>
+                </p>
+                <p>
+                    <label for="job">Job Role:</label>
+                    <select name="user_job" id="job">
+                        <option value="frontend">Front-End Developer</option>
+                        <option value="backend">Back-End Developer</option>
+                        <option value="fullstack">Full-Stack Developer</option>
+                        <option value="uiux">UI/UX Designer</option>
+                    </select>
+                </p>
+                <p>
+                    <span class="title">Interests:</span>
+                    <input type="checkbox" id="development" name="user_interest" value="development" />
+                    <label for="development" class="light">Development</label><br>
+                    <input type="checkbox" id="design" name="user_interest" value="design" />
+                    <label for="design" class="light">Design</label><br>
+                    <input type="checkbox" id="business" name="user_interest" value="business" />
+                    <label for="business" class="light">Business</label>
+                </p>
+            </fieldset>
+
+            <button type="submit" class="btn">Sign Up</button>
+        </form>
+    </div>
+</body>
+</html>
