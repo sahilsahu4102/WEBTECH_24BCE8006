@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign Up</title>
+</head>
+<body>
+    <h2>Sign Up</h2>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>1 Your Basic Info</legend>
+            <p>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="user_name" />
+            </p>
+            <p>
+                <label for="mail">Email:</label><br>
+                <input type="email" id="mail" name="user_email" />
+            </p>
+            <p>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="user_password" />
+            </p>
+            <p>
+                Age:<br>
+                <input type="radio" id="under13" name="age" value="under_13" />
+                <label for="under13">Under 13</label><br>
+                <input type="radio" id="over13" name="age" value="over_13" />
+                <label for="over13">Over 13</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>2 Your Profile</legend>
+            <p>
+                <label for="bio">Bio:</label><br>
+                <textarea id="bio" name="user_bio"></textarea>
+            </p>
+            <p>
+                <label for="job">Job Role:</label><br>
+                <select name="user_job" id="job">
+                    <option value="frontend">Front-End Developer</option>
+                    <option value="backend">Back-End Developer</option>
+                    <option value="fullstack">Full-Stack Developer</option>
+                    <option value="uiux">UI/UX Designer</option>
+                </select>
+            </p>
+            <p>
+                Interests:<br>
+                <input type="checkbox" id="development" name="user_interest" value="development" />
+                <label for="development">Development</label><br>
+                <input type="checkbox" id="design" name="user_interest" value="design" />
+                <label for="design">Design</label><br>
+                <input type="checkbox" id="business" name="user_interest" value="business" />
+                <label for="business">Business</label>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Sign Up</button>
+        </p>
+    </form>
+</body>
+</html>
